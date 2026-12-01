@@ -190,7 +190,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Download signed release assets
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: HuiXiang-${{ needs.build.outputs.version }}-signed
           path: release-assets
